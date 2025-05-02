@@ -1,4 +1,4 @@
-# Welcome to the DNS-Workshop 
+# Welcome to the DNS Workshop 
 
 ![DNS-Workshop Logo](DNS-Workshop-Logo-small.png)
 
